@@ -1,0 +1,56 @@
+Nome: Jurandir Tenório Vaz Neto
+Data: 26/10/2026
+
+1. docker pull docker/welcome-to-docker
+Utilizamos esse comando para baixar a imagem do DockerHub.
+
+2. docker run --detach --name welcome --publish 8080:80 docker/welcome-to-docker
+Utilizamos esse comando para criar e executar um container a partir da imagem que baixamos anteriormente.
+*--detach: faz o container rodar em segundo plano
+*--name: define o nome do container como welcome
+*--publish: conecta a porta 8080 da nossa máquina com a porta 80 do container 
+*docker/welcome-to-docker: indica qual a imagem será utilizada. 
+
+3. docker rm --force welcome
+Esse comando remove o container welcome. O --force remove o container mesmo que ele esteja sendo executado. 
+
+4. git clone https://github.com/docker/getting-started-todo-app
+Utilizamos esse comando para clonar o repositório do GitHub que contém os arquivos da aplicação disponibilizada pelo Docker. 
+
+5. cd getting-started-todo-app
+Com esse comando conseguimos entrar na pasta do projeto que clonamos. 
+
+6. docker compose up --build --detach
+Utilizamos esse comando para iniciar os serviços da aplicação que estão no arquivo compose.yaml. 
+*docker compose up: cria os containers dos serviços definidos no arquivo. 
+*--build: constrói as imagens necessárias antes de iniciar os containers.
+*--detach: executa os containers em segundo plano.
+
+7. docker compose ps
+Esse comando mostra os containers que foram iniciados pelo Docker Compose.
+
+8. docker build --tag <YOUR_DOCKER_USERNAME>/getting-started-todo-app .
+Utilizamos esse comando para construir uma imagem Docker da aplicação a partir das instruções presentes no Dockerfile.
+*docker build: inicia a construção da imagem.
+*--tag: permite definir um nome para a imagem.
+*<YOUR_DOCKER_USERNAME>: deve ser substituído pelo nosso usuário do Docker Hub.
+*.: indica que o Docker deve utilizar a pasta atual como contexto de construção.
+
+9. docker run --detach --name todo --publish 8080:3000 <YOUR_DOCKER_USERNAME>/getting-started-todo-app
+Esse comando cria e inicia um container utilizando a imagem que construimos anteriormente.
+*--detach: executa o container em segundo plano.
+*--name todo: define o nome do container como "todo".
+*--publish 8080:3000: conecta a porta 8080 da nossa máquina à porta 3000 do container.
+*<YOUR_DOCKER_USERNAME>/getting-started-todo-app: indica a imagem que será utilizada.
+
+10. docker login
+Utilizamos esse comando para fazer login com nossa conta do Docker Hub pelo terminal. 
+
+11. docker push YOUR_DOCKER_USERNAME/getting-started-todo-app
+Esse comando envia a imagem criada na nossa máquina para o Docker Hub.
+
+12. docker rm --force todo
+Utilizamos esse comando para remover o container todo, criado anteriormente para testar nossa imagem.
+
+13. docker compose down --volumes
+Esse comando encerra e remove os containers e as redes criados pelo Docker Compose.
