@@ -8,7 +8,7 @@ public class Produto {
 
     public Produto(String nome, double precoBase) {
         this.nome = nome;
-        this.precoBase = precoBase;
+        setPrecoBase(precoBase);
     }
 
     public String getNome() {
@@ -24,10 +24,20 @@ public class Produto {
     }
 
     public void setPrecoBase(double precoBase) {
-        this.precoBase = precoBase;
+        if (precoBase >= 0) {
+            this.precoBase = precoBase;
+        } else {
+            System.out.println("Preço base inválido, valor não alterado.");
+        }
     }
 
     public double calcularPrecoFinal(){
         return this.precoBase;
+    }
+
+    public void exibirDados() {
+        System.out.println("Produto: " + nome);
+        System.out.printf("Preço base: R$ %.2f%n", precoBase);
+        System.out.printf("Preço final: R$ %.2f%n", calcularPrecoFinal());
     }
 }
