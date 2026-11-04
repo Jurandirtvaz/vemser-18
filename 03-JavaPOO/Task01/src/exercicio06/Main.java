@@ -40,7 +40,11 @@ public class Main {
                     System.out.println("Documento comprobatório: ");
                     String documento = sc.nextLine();
 
-                    ingressos.add(new IngressoMeia(evento, preco, documento));
+                    System.out.println("Percentual de desconto (ex: 50): ");
+                    double desconto = sc.nextDouble();
+                    sc.nextLine();
+
+                    ingressos.add(new IngressoMeia(evento, preco, documento, desconto));
                 }
 
                 System.out.println("Ingresso cadastrado!");
@@ -53,10 +57,7 @@ public class Main {
         // for each para percorrer os ingressos e printar
         System.out.println("=== Ingressos ===");
         for (Ingresso ingresso : ingressos){
-            System.out.println("Evento: " + ingresso.getNomeEvento());
-            System.out.println("Preço base: " + ingresso.getPrecoBase());
-            System.out.printf("Preço final: %.2f", ingresso.calcularPrecoFinal());
-            System.out.println();
+            ingresso.exibirDados();
             System.out.println("-------------------------");
         }
 
