@@ -9,13 +9,14 @@ public class Mago extends Personagem {
         this.mana = mana;
     }
 
-    public void ataqueEspecial (Personagem alvo) {
+    @Override
+    public void atacar (Personagem alvo) {
         int custo = 20;
-        int dano = 40;
+        int dano = 30 + getNivel() * 2;
 
         if (this.mana >= custo){
             this.mana -= custo;
-            System.out.println(getNome() + " lançou um ataque especial em " + alvo.getNome());
+            System.out.println(getNome() + " lançou um ataque mágico em " + alvo.getNome());
             alvo.receberDano(dano);
         } else {
             System.out.println(getNome() + " não tem mana suficiente");
