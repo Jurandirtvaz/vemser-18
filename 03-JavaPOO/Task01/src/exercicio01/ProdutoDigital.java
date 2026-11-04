@@ -14,4 +14,10 @@ public class ProdutoDigital extends Produto {
         double taxaPorMb = this.tamanhoArquivoMb * 0.01;
         return getPrecoBase() + taxaPorMb;
     }
+
+    @Override
+    public void exibirDados() {
+        super.exibirDados();
+        System.out.printf("Tamanho do arquivo: %.2f MB%n", tamanhoArquivoMb);
+    }
 }
