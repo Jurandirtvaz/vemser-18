@@ -49,10 +49,7 @@ public class Main {
 
         // percorrer o array imprimindo
         for (int i = 0; i < portfolio.length; i++){
-            System.out.println("Endereço: " + portfolio[i].getEndereco());
-            System.out.println("Área total: " + portfolio[i].getAreaTotal());
-            System.out.println("Aluguel base: " + portfolio[i].getValorBaseAluguel());
-            System.out.printf("Valor total da locação: %.2f", portfolio[i].calcularValorTotalLocacao());
+            portfolio[i].exibirDados();
             System.out.println();
         }
         sc.close();

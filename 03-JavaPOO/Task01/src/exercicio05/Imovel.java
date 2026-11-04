@@ -27,4 +27,11 @@ public class Imovel {
     public double calcularValorTotalLocacao(){
         return this.valorBaseAluguel;
     }
+
+    public void exibirDados() {
+        System.out.println("Endereço: " + endereco);
+        System.out.println("Área total: " + areaTotal);
+        System.out.println("Aluguel base: " + valorBaseAluguel);
+        System.out.printf("Valor total da locação: %.2f%n", calcularValorTotalLocacao());
+    }
 }
