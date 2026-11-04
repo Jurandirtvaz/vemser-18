@@ -33,4 +33,12 @@ public class Veiculo {
     public double calcularImposto() {
         return this.precoBase;
     }
+
+    public void exibirDados() {
+        System.out.println("Marca: " + marca);
+        System.out.println("Modelo: " + modelo);
+        System.out.println("Ano de fabricação: " + anoFabricacao);
+        System.out.println("Preço base: " + precoBase);
+        System.out.printf("Imposto: %.2f%n", calcularImposto());
+    }
 }

@@ -42,7 +42,9 @@ public class ContaBancaria {
         }
     }
 
-    public void debitar (double valor) {
-        this.saldo -= valor;
+    protected void debitar (double valor) {
+        if (valor > 0) {
+            this.saldo -= valor;
+        }
     }
 }

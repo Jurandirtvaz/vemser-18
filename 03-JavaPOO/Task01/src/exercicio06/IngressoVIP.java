@@ -20,4 +20,11 @@ public class IngressoVIP extends Ingresso{
             return getPrecoBase() + this.valorCamarote;
         }
     }
+
+    @Override
+    public void exibirDados() {
+        super.exibirDados();
+        System.out.println("Valor do camarote: " + valorCamarote);
+        System.out.println("Open bar: " + (temOpenBar ? "sim" : "não"));
+    }
 }

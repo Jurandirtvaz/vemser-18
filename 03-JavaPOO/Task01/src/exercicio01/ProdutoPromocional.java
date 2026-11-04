@@ -13,4 +13,10 @@ public class ProdutoPromocional extends Produto {
     public double calcularPrecoFinal() {
         return getPrecoBase() - (getPrecoBase() * desconto / 100);
     }
+
+    @Override
+    public void exibirDados() {
+        super.exibirDados();
+        System.out.printf("Desconto: %.2f%%%n", desconto);
+    }
 }

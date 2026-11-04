@@ -18,4 +18,11 @@ public class Casa extends Imovel {
             return getValorBaseAluguel();
         }
     }
+
+    @Override
+    public void exibirDados() {
+        super.exibirDados();
+        System.out.println("Tamanho do quintal: " + tamanhoQuintal);
+        System.out.println("Piscina: " + (possuiPiscina ? "sim" : "não"));
+    }
 }

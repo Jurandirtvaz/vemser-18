@@ -15,4 +15,11 @@ public class Apartamento extends Imovel {
     public double calcularValorTotalLocacao(){
        return getValorBaseAluguel() + this.valorCondominio;
     }
+
+    @Override
+    public void exibirDados() {
+        super.exibirDados();
+        System.out.println("Andar: " + numeroAndar);
+        System.out.println("Condomínio: " + valorCondominio);
+    }
 }

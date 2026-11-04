@@ -21,4 +21,10 @@ public class Ingresso {
     public double calcularPrecoFinal(){
         return this.precoBase;
     }
+
+    public void exibirDados() {
+        System.out.println("Evento: " + nomeEvento);
+        System.out.println("Preço base: " + precoBase);
+        System.out.printf("Preço final: %.2f%n", calcularPrecoFinal());
+    }
 }

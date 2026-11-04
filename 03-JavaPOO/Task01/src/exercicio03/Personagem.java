@@ -39,6 +39,7 @@ public class Personagem {
 
     public void atacar (Personagem alvo){
         System.out.println(this.nome + " atacou " + alvo.getNome());
-        alvo.receberDano(10);
+        int dano = 5 + this.nivel * 2;
+        alvo.receberDano(dano);
     }
 }

@@ -52,11 +52,7 @@ public class Main {
         // for para printar o resultado
         System.out.println(" === Frota === ");
         for (int i = 0; i < frota.length; i++) {
-            System.out.println("Marca: " + frota[i].getMarca());
-            System.out.println("Modelo: " + frota[i].getModelo());
-            System.out.println("Ano de fabricação: " + frota[i].getAnoFabricacao());
-            System.out.println("Preço base: " + frota[i].getPrecoBase());
-            System.out.printf("Imposto: %.2f%n", frota[i].calcularImposto());
+            frota[i].exibirDados();
             System.out.println();
         }
         sc.close();

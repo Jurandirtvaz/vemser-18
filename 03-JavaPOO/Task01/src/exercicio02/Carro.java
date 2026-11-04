@@ -26,4 +26,11 @@ public class Carro extends Veiculo {
 
         return getPrecoBase() * percentual;
     }
+
+    @Override
+    public void exibirDados() {
+        super.exibirDados();
+        System.out.println("Quantidade de portas: " + qtdePortas);
+        System.out.println("Ar-condicionado: " + (temArCondicionado ? "sim" : "não"));
+    }
 }

@@ -17,4 +17,11 @@ public class ProdutoFisico extends Produto{
         double frete = this.peso * this.taxaFrete;
         return getPrecoBase() + frete;
     }
+
+    @Override
+    public void exibirDados() {
+        super.exibirDados();
+        System.out.printf("Peso: %.2f%n", peso);
+        System.out.printf("Taxa de frete: %.2f%n", taxaFrete);
+    }
 }
