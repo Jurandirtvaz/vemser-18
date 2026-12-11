@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça os planos individual, familiar e empresarial do Cuidar do Sertão e consulte os prazos de carência.">
+    <title>Planos e Coberturas - Cuidar do Sertão</title>
+    <link rel="icon" href="./favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+    <div class="barra-acessibilidade">
+        <button type="button" id="btn-diminuir-fonte" aria-label="Diminuir tamanho do texto">A-</button>
+        <button type="button" id="btn-aumentar-fonte" aria-label="Aumentar tamanho do texto">A+</button>
+        <button type="button" id="btn-alto-contraste" aria-pressed="false">Alto contraste</button>
+    </div>
+
+    <header class="cabecalho">
+        <div class="cabecalho-conteudo">
+            <a class="marca" href="./index.html">
+                <img src="./img/logo-cuidar-do-sertao.png" alt="" width="64" height="64">
+                <span>Cuidar do Sertão</span>
+            </a>
+            <nav aria-label="Menu principal">
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./planos.html" aria-current="page">Planos</a></li>
+                    <li><a href="./contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <h1>Planos e coberturas</h1>
+        <p>Escolha a modalidade que combina com a sua rotina. Todas têm consultas, exames e internação na rede credenciada da região.</p>
+
+        <section>
+            <h2>Modalidades</h2>
+
+            <h3>Individual</h3>
+            <p>Para quem quer cuidar da própria saúde com um plano só seu.</p>
+
+            <h3>Familiar</h3>
+            <p>Cobre o titular e a família no mesmo contrato, com um valor mais em conta por pessoa.</p>
+
+            <h3>Empresarial</h3>
+            <p>Para empresas que querem oferecer o plano aos funcionários, com carências menores.</p>
+        </section>
+
+        <section>
+            <h2>Prazos de carência</h2>
+            <p>Carência é o tempo que você espera, depois de contratar, para usar cada cobertura.</p>
+
+            <div class="tabela-rolagem" role="region" aria-label="Tabela de prazos de carência" tabindex="0">
+                <table>
+                    <caption>Prazos de carência por cobertura e modalidade</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Cobertura</th>
+                            <th scope="col">Individual</th>
+                            <th scope="col">Familiar</th>
+                            <th scope="col">Empresarial</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Urgência e emergência</th>
+                            <td>24 horas</td>
+                            <td>24 horas</td>
+                            <td>24 horas</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Consultas</th>
+                            <td>30 dias</td>
+                            <td>30 dias</td>
+                            <td>Sem carência</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Exames simples</th>
+                            <td>30 dias</td>
+                            <td>30 dias</td>
+                            <td>15 dias</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Exames complexos</th>
+                            <td>180 dias</td>
+                            <td>180 dias</td>
+                            <td>90 dias</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Internação</th>
+                            <td>180 dias</td>
+                            <td>180 dias</td>
+                            <td>90 dias</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Parto</th>
+                            <td>300 dias</td>
+                            <td>300 dias</td>
+                            <td>180 dias</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <p>Quer saber o valor? <a href="./contato.html">Peça uma proposta</a>.</p>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="ano-atual">2026</span> Cuidar do Sertão Plano de Saúde.</p>
+        <p>Emergência: <a href="tel:192">192 (SAMU)</a> | Ouvidoria: <a href="tel:08000000001">0800 000 0001</a></p>
+    </footer>
+    <script src="./js/script.js"></script>
+</body>
+</html>
