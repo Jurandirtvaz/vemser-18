@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cuidar do Sertão: plano de saúde com consultas, exames e rede credenciada regional, com atendimento próximo e acessível.">
+    <title>Cuidar do Sertão - Plano de Saúde</title>
+    <link rel="icon" href="./favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+    <div class="barra-acessibilidade">
+        <button type="button" id="btn-diminuir-fonte" aria-label="Diminuir tamanho do texto">A-</button>
+        <button type="button" id="btn-aumentar-fonte" aria-label="Aumentar tamanho do texto">A+</button>
+        <button type="button" id="btn-alto-contraste" aria-pressed="false">Alto contraste</button>
+    </div>
+
+    <header class="cabecalho">
+        <div class="cabecalho-conteudo">
+            <a class="marca" href="./index.html">
+                <img src="./img/logo-cuidar-do-sertao.png" alt="" width="64" height="64">
+                <span>Cuidar do Sertão</span>
+            </a>
+            <nav aria-label="Menu principal">
+                <ul>
+                    <li><a href="./index.html" aria-current="page">Home</a></li>
+                    <li><a href="./planos.html">Planos</a></li>
+                    <li><a href="./contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <h1>Cuidar do Sertão: saúde de qualidade para a nossa gente</h1>
+
+        <figure class="banner">
+            <img
+                id="imagem-banner"
+                class="banner-imagem"
+                src="./img/banner-cuidar-do-sertao.jpg"
+                width="1344"
+                height="756"
+                alt="Casal de idosos sorrindo ao pôr do sol no sertão. Cuidar do Sertão, plano de saúde: consultas em diversas especialidades, exames completos, rede credenciada regional e cuidado próximo, acessível e humanizado."
+            >
+            <figcaption>
+                <button type="button" id="btn-filtro-imagem" aria-pressed="false">Alterar filtro da imagem</button>
+            </figcaption>
+        </figure>
+
+        <h2>Nossos diferenciais</h2>
+        <ul>
+            <li>Consultas em diversas especialidades</li>
+            <li>Exames completos</li>
+            <li>Rede credenciada regional</li>
+            <li>Atendimento próximo e humanizado</li>
+        </ul>
+
+        <h2>Atendimento e emergência</h2>
+        <p>Em caso de urgência, ligue para o SAMU: <a href="tel:192">192</a>.</p>
+        <p>Central de atendimento: <a href="tel:08000000000">0800 000 0000</a>.</p>
+        <p>Quer uma proposta? Vá para a página de <a href="./contato.html">contato</a>.</p>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="ano-atual">2026</span> Cuidar do Sertão Plano de Saúde.</p>
+        <p>Emergência: <a href="tel:192">192 (SAMU)</a> | Ouvidoria: <a href="tel:08000000001">0800 000 0001</a></p>
+    </footer>
+    <script src="./js/script.js"></script>
+</body>
+</html>
