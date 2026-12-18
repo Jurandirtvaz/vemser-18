@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Doce Herança: doces e sobremesas de tradição para encomendar pelo WhatsApp. Veja o cardápio de sobremesas.">
+    <title>Doce Herança - Tradição e Sabor</title>
+    <link rel="icon" href="./favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Fraunces:wght@600;700&amp;display=swap">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/app.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+    <div class="barra-acessibilidade">
+        <button type="button" id="btn-diminuir-fonte" aria-label="Diminuir tamanho do texto">A-</button>
+        <button type="button" id="btn-aumentar-fonte" aria-label="Aumentar tamanho do texto">A+</button>
+        <button type="button" id="btn-alto-contraste" aria-pressed="false">Alto contraste</button>
+    </div>
+
+    <header class="cabecalho">
+        <div class="cabecalho-conteudo">
+            <a class="marca" href="./index.html">
+                <img src="./img/logo-doce-heranca-transparente.svg" alt="" width="64" height="64">
+                <span>Doce Herança</span>
+            </a>
+            <nav aria-label="Menu principal">
+                <ul>
+                    <li><a href="#cardapio">Cardápio</a></li>
+                    <li><a href="#como-encomendar">Como encomendar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <section class="hero" aria-labelledby="titulo-hero">
+            <h1 id="titulo-hero">Doces de família, feitos com tradição</h1>
+            <p>Sobremesas que lembram a casa de vó. Escolha no cardápio e faça sua encomenda direto pelo WhatsApp.</p>
+            <a class="botao" href="#cardapio">Ver cardápio</a>
+        </section>
+
+        <section id="cardapio" aria-labelledby="titulo-cardapio">
+            <h2 id="titulo-cardapio">Nosso cardápio</h2>
+            <p id="status-cardapio" class="status" role="status">Carregando sobremesas...</p>
+            <ul id="lista-cards" class="cards"></ul>
+        </section>
+
+        <section id="como-encomendar" aria-labelledby="titulo-encomendar">
+            <h2 id="titulo-encomendar">Como encomendar</h2>
+            <ol class="passos">
+                <li>Escolha a sobremesa no cardápio.</li>
+                <li>Clique em "Pedir pelo WhatsApp".</li>
+                <li>Combine quantidade, entrega e pagamento com a gente.</li>
+            </ol>
+            <a
+                class="botao botao-whatsapp"
+                id="link-whatsapp"
+                href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20encomenda."
+                target="_blank"
+                rel="noopener noreferrer"
+            >Chamar no WhatsApp</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="ano-atual">2026</span> Doce Herança. Tradição &amp; Sabor.</p>
+        <p>Encomendas: <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
+    </footer>
+
+    <template id="modelo-card">
+        <li class="card">
+            <img class="card-imagem" src="" alt="" width="350" height="350" loading="lazy">
+            <div class="card-corpo">
+                <h3 class="card-titulo"></h3>
+                <a class="botao botao-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Pedir pelo WhatsApp</a>
+            </div>
+        </li>
+    </template>
+</body>
+</html>

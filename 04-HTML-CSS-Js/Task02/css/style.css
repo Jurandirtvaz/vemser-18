@@ -1,0 +1,470 @@
+/* Doce Herança - estilos globais */
+
+:root {
+  --fundo: #fcefd0;
+  --superficie: #fffaf0;
+  --texto: #2b160f;
+  --titulo: #431f16;
+  --destaque: #431f16;
+  --destaque-texto: #fcefd0;
+  --borda: #c9a77a;
+  --link: #7a2e12;
+  --whatsapp: #0b6b3a;
+  --whatsapp-texto: #ffffff;
+  --foco: #431f16;
+  --fonte-titulo: "Fraunces", Georgia, serif;
+  --fonte-texto: "Atkinson Hyperlegible", Arial, sans-serif;
+  --largura-max: 1120px;
+  --espaco-lateral: clamp(1rem, 4vw, 2.5rem);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 1rem;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: var(--fonte-texto);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 0.75rem;
+  color: var(--titulo);
+  font-family: var(--fonte-titulo);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw + 0.5rem, 3.25rem);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3vw + 0.5rem, 2.25rem);
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+p {
+  max-width: 65ch;
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--link);
+}
+
+img {
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid var(--foco);
+  outline-offset: 3px;
+}
+
+/* acessibilidade */
+.skip-link {
+  position: absolute;
+  left: 0;
+  top: -100px;
+  z-index: 10;
+  padding: 0.6rem 1rem;
+  background: var(--destaque);
+  color: var(--destaque-texto);
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+.barra-acessibilidade {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  padding: 0.5rem var(--espaco-lateral);
+  background: var(--destaque);
+}
+
+.barra-acessibilidade button {
+  background: var(--destaque);
+  border-color: var(--destaque-texto);
+  color: var(--destaque-texto);
+}
+
+.barra-acessibilidade button:hover,
+.barra-acessibilidade button[aria-pressed="true"] {
+  background: var(--destaque-texto);
+  color: var(--destaque);
+}
+
+.barra-acessibilidade :focus-visible {
+  outline-color: var(--destaque-texto);
+}
+
+/* botoes */
+button,
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.5rem 1.25rem;
+  border: 2px solid var(--destaque);
+  border-radius: 999px;
+  background: var(--destaque);
+  color: var(--destaque-texto);
+  font: inherit;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.botao:hover {
+  background: var(--destaque-texto);
+  color: var(--destaque);
+}
+
+.botao-whatsapp {
+  border-color: var(--whatsapp);
+  background: var(--whatsapp);
+  color: var(--whatsapp-texto);
+}
+
+.botao-whatsapp:hover {
+  background: var(--whatsapp-texto);
+  color: var(--whatsapp);
+}
+
+/* cabecalho */
+.cabecalho {
+  background: var(--superficie);
+  border-bottom: 3px solid var(--borda);
+}
+
+.cabecalho-conteudo {
+  max-width: var(--largura-max);
+  margin-inline: auto;
+  padding: 0.75rem var(--espaco-lateral);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+}
+
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 44px;
+  color: var(--titulo);
+  font-family: var(--fonte-titulo);
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.marca img {
+  display: block;
+  width: clamp(88px, 22vw, 120px);
+  height: auto;
+}
+
+.cabecalho ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cabecalho nav a {
+  display: block;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.6rem 0.9rem;
+  border-radius: 6px;
+  color: var(--titulo);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.cabecalho nav a:hover {
+  background: var(--fundo);
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+
+/* conteudo */
+main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--largura-max);
+  margin-inline: auto;
+  padding: 1.5rem var(--espaco-lateral) 3rem;
+}
+
+main > section + section {
+  margin-top: 3rem;
+}
+
+.hero {
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  border-radius: 1rem;
+  background: var(--destaque);
+  color: var(--destaque-texto);
+}
+
+.hero h1 {
+  color: var(--destaque-texto);
+}
+
+.hero .botao {
+  background: var(--destaque-texto);
+  border-color: var(--destaque-texto);
+  color: var(--destaque);
+}
+
+.hero .botao:hover {
+  background: var(--destaque);
+  color: var(--destaque-texto);
+}
+
+.hero :focus-visible {
+  outline-color: var(--destaque-texto);
+}
+
+/* cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 2px solid var(--borda);
+  border-radius: 1rem;
+  background: var(--superficie);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgb(67 31 22 / 0.2);
+}
+
+.card-imagem {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: var(--borda);
+}
+
+.card-corpo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.card-titulo {
+  margin: 0;
+}
+
+/* mensagens da API (carregando / erro) */
+.status {
+  padding: 0.75rem 1rem;
+  border-left: 6px solid var(--borda);
+  background: var(--superficie);
+}
+
+.status:empty {
+  display: none;
+}
+
+.status.erro {
+  border-left-color: #b00020;
+}
+
+/* como encomendar */
+.passos {
+  max-width: 65ch;
+  margin: 0 0 1.5rem;
+  padding-left: 1.5rem;
+}
+
+.passos li {
+  margin-bottom: 0.5rem;
+}
+
+/* rodape */
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding: 1rem var(--espaco-lateral);
+  background: var(--destaque);
+  color: var(--destaque-texto);
+}
+
+footer p {
+  max-width: none;
+  margin: 0;
+}
+
+footer a {
+  color: var(--destaque-texto);
+}
+
+footer :focus-visible {
+  outline-color: var(--destaque-texto);
+}
+
+/* alto contraste */
+body.alto-contraste {
+  --fundo: #000000;
+  --superficie: #000000;
+  --texto: #ffffff;
+  --titulo: #ffff00;
+  --destaque: #000000;
+  --destaque-texto: #ffff00;
+  --borda: #ffffff;
+  --link: #ffff00;
+  --whatsapp: #000000;
+  --whatsapp-texto: #00ff66;
+  --foco: #ffff00;
+}
+
+body.alto-contraste .barra-acessibilidade,
+body.alto-contraste .hero,
+body.alto-contraste footer {
+  border: 3px solid #ffff00;
+}
+
+body.alto-contraste .botao,
+body.alto-contraste button {
+  border-color: #ffff00;
+}
+
+body.alto-contraste .botao-whatsapp {
+  border-color: #00ff66;
+}
+
+body.alto-contraste .botao:hover,
+body.alto-contraste button:hover,
+body.alto-contraste button[aria-pressed="true"] {
+  background: #ffff00;
+  color: #000000;
+}
+
+body.alto-contraste .botao-whatsapp:hover {
+  background: #00ff66;
+  color: #000000;
+}
+
+body.alto-contraste .hero .botao {
+  background: #000000;
+  color: #ffff00;
+}
+
+body.alto-contraste .hero .botao:hover {
+  background: #ffff00;
+  color: #000000;
+}
+
+body.alto-contraste .marca img {
+  padding: 4px;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+body.alto-contraste .cabecalho nav a:hover {
+  background: #ffff00;
+  color: #000000;
+}
+
+body.alto-contraste .card:hover {
+  box-shadow: none;
+  border-color: #ffff00;
+}
+
+/* telas pequenas */
+@media (max-width: 30rem) {
+  .cabecalho-conteudo,
+  footer {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .barra-acessibilidade {
+    justify-content: center;
+  }
+
+  .cabecalho nav,
+  .cabecalho ul {
+    width: 100%;
+  }
+
+  .cabecalho li {
+    flex: 1;
+  }
+
+  .cabecalho nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    border: 2px solid var(--borda);
+    text-align: center;
+  }
+
+  .hero .botao,
+  .passos + .botao {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .card:hover {
+    transform: none;
+  }
+}
