@@ -5,11 +5,11 @@ type CodeBlockProps = {
 
 export default function CodeBlock({ titulo, codigo }: CodeBlockProps) {
     return (
-        <figure className="rounded-lg overflow-hidden border border-slate-700">
-            <figcaption className="bg-slate-800 text-slate-300 text-sm px-4 py-2">
+        <figure className="rounded-xl overflow-hidden bg-neutral-700">
+            <figcaption className="bg-neutral-800 text-neutral-200 text-sm font-medium px-4 py-2">
                 {titulo}
             </figcaption>
-            <pre className="bg-slate-900 text-slate-100 p-4 overflow-x-auto text-sm">
+            <pre className="text-neutral-100 p-4 overflow-x-auto text-sm font-mono">
                 <code>{codigo}</code>
             </pre>
         </figure>
